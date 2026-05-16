@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ent-producer-001",
+    "name": "Producer Node",
+    "role": "Producer",
+    "nodeStatus": "ACTIVE",
+    "peerId": "peer-producer-a7f3c2e1",
+    "lastActive": "2026-05-16T07:23:15.417Z",
+    "networkAddress": "192.168.10.101:7051"
+  },
+  {
+    "id": "ent-processor-002",
+    "name": "Processor Node",
+    "role": "Processor",
+    "nodeStatus": "ACTIVE",
+    "peerId": "peer-processor-b8e4d3f2",
+    "lastActive": "2026-05-16T07:23:15.417Z",
+    "networkAddress": "192.168.10.102:7051"
+  },
+  {
+    "id": "ent-warehouse-003",
+    "name": "Warehouse Node",
+    "role": "Warehouse",
+    "nodeStatus": "ACTIVE",
+    "peerId": "peer-warehouse-c9f5e4a3",
+    "lastActive": "2026-05-16T07:23:15.417Z",
+    "networkAddress": "192.168.10.103:7051"
+  },
+  {
+    "id": "ent-distributor-004",
+    "name": "Distributor Node",
+    "role": "Distributor",
+    "nodeStatus": "ACTIVE",
+    "peerId": "peer-distributor-d0a6f5b4",
+    "lastActive": "2026-05-16T07:23:15.417Z",
+    "networkAddress": "192.168.10.104:7051"
+  },
+  {
+    "id": "ent-retailer-005",
+    "name": "Retailer Node",
+    "role": "Retailer",
+    "nodeStatus": "ACTIVE",
+    "peerId": "peer-retailer-e1b7a6c5",
+    "lastActive": "2026-05-16T07:23:15.417Z",
+    "networkAddress": "192.168.10.105:7051"
+  }
+]
